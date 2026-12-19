@@ -1,0 +1,6 @@
+interface:
+  display_name: "简历 JD 面试准备"
+  short_description: "结合简历拆解岗位 JD、初筛亮点、面试问答与岗位 OKR"
+  default_prompt: "使用 $jd-resume-interview 帮我准备这个面试，读取我提供的简历（文字、PDF 或图片）和岗位 JD，给出 JD 标注、初筛亮点、Top 10 面试问答、逐段经历追问及岗位可能的 OKR。"
+policy:
+  allow_implicit_invocation: true
